@@ -1,0 +1,132 @@
+{
+  "model_id": "Qwen/Qwen3.5-0.8B",
+  "device": "cpu",
+  "gpu": "cpu",
+  "transformers_version": "5.20.2",
+  "n_cal": 3,
+  "n_test": 5,
+  "iwsp_gates": {
+    "0": 0.0,
+    "1": 1.0,
+    "2": 0.0,
+    "4": 0.0,
+    "5": 0.0,
+    "6": 0.0,
+    "8": 1.0,
+    "9": 0.5,
+    "10": 1.0,
+    "12": 0.0,
+    "13": 0.0,
+    "14": 0.0,
+    "16": 1.0,
+    "17": 0.0,
+    "18": 1.0,
+    "20": 1.0,
+    "21": 0.0,
+    "22": 0.0
+  },
+  "summary": {
+    "oracle_full_prefill": {
+      "exact_all_pct": 100.0,
+      "target_hit_pct": 100.0,
+      "cont_kl_vs_oracle": 0.0,
+      "cont_nll": 1.43004,
+      "cont_ppl": 4.1789,
+      "first_tok_kl": 0.0,
+      "merge_ms": 6976.93,
+      "speedup_vs_oracle": 1.0
+    },
+    "naive_zero_gdn": {
+      "exact_all_pct": 100.0,
+      "target_hit_pct": 100.0,
+      "cont_kl_vs_oracle": 0.2469,
+      "cont_nll": 1.64812,
+      "cont_ppl": 5.1972,
+      "first_tok_kl": 0.78015,
+      "merge_ms": 13.87,
+      "speedup_vs_oracle": 502.9
+    },
+    "last_chunk_gdn": {
+      "exact_all_pct": 80.0,
+      "target_hit_pct": 93.33,
+      "cont_kl_vs_oracle": 0.23504,
+      "cont_nll": 1.57715,
+      "cont_ppl": 4.8411,
+      "first_tok_kl": 0.77628,
+      "merge_ms": 14.37,
+      "speedup_vs_oracle": 485.4
+    },
+    "naive_avg_gdn": {
+      "exact_all_pct": 60.0,
+      "target_hit_pct": 86.67,
+      "cont_kl_vs_oracle": 0.21876,
+      "cont_nll": 1.57113,
+      "cont_ppl": 4.8121,
+      "first_tok_kl": 0.7567,
+      "merge_ms": 15.87,
+      "speedup_vs_oracle": 439.6
+    },
+    "full_monoid": {
+      "exact_all_pct": 60.0,
+      "target_hit_pct": 86.67,
+      "cont_kl_vs_oracle": 0.23914,
+      "cont_nll": 1.57152,
+      "cont_ppl": 4.8139,
+      "first_tok_kl": 0.97459,
+      "merge_ms": 333.45,
+      "speedup_vs_oracle": 20.9
+    },
+    "shallow_monoid_L0_L2": {
+      "exact_all_pct": 60.0,
+      "target_hit_pct": 86.67,
+      "cont_kl_vs_oracle": 0.25903,
+      "cont_nll": 1.68451,
+      "cont_ppl": 5.3898,
+      "first_tok_kl": 0.87836,
+      "merge_ms": 67.14,
+      "speedup_vs_oracle": 103.9
+    },
+    "iwsp_layer_gated": {
+      "exact_all_pct": 100.0,
+      "target_hit_pct": 100.0,
+      "cont_kl_vs_oracle": 0.2066,
+      "cont_nll": 1.58684,
+      "cont_ppl": 4.8883,
+      "first_tok_kl": 0.37858,
+      "merge_ms": 138.15,
+      "speedup_vs_oracle": 50.5
+    }
+  },
+  "samples": [
+    {
+      "id": 3,
+      "targets": [
+        "KX-4211",
+        "Henrik Lindqvist",
+        "ZR-8359"
+      ],
+      "oracle_full_prefill": "KX-4211, Henrik Lindqvist, ZR-8359",
+      "naive_zero_gdn": "KX-4211, Henrik Lindqvist, ZR-8359",
+      "last_chunk_gdn": "Authorization Code: KX-4211\nLead Systems Architect: Henrik Lindqvist\nFailover Authorization Code: ZR-8359",
+      "naive_avg_gdn": "Authorization Code: KX-4211\nLead Systems Architect: Henrik Lindqvist\nFailover Authorization Code: ZR-8359",
+      "full_monoid": "Authorization Code for VesperaOS: KX-4211\nLead Systems Architect for VesperaOS: Henrik Lindqvist\nFailover Authorization Code for AetherGrid: ZR-8359",
+      "shallow_monoid_L0_L2": "Authorization Code for VesperaOS: KX-4211\nLead Systems Architect for VesperaOS: Henrik Lindqvist\nFailover Authorization Code for AetherGrid: ZR-8359",
+      "iwsp_layer_gated": "KX-4211, Henrik Lindqvist, ZR-8359"
+    },
+    {
+      "id": 4,
+      "targets": [
+        "KX-4248",
+        "Sofia Morales",
+        "ZR-8412"
+      ],
+      "oracle_full_prefill": "KX-4248, Sofia Morales, ZR-8412",
+      "naive_zero_gdn": "Authorization Code: KX-4248\nLead Systems Architect: Sofia Morales\nFailover Authorization Code: ZR-8412",
+      "last_chunk_gdn": "Authorization Code: KX-4248\nLead Systems Architect: Sofia Morales\nFailover Authorization Code: ZR-8412",
+      "naive_avg_gdn": "Authorization Code: KX-4248\nLead Systems Architect: Sofia Morales\nFailover Authorization Code: ZR-8412",
+      "full_monoid": "Authorization Code for KestrelDB: KX-4248\nLead Systems Architect for KestrelDB: Sofia Morales\nFailover Authorization Code for HeliosCore: ZR-8412",
+      "shallow_monoid_L0_L2": "Authorization Code for KestrelDB: KX-4248\nLead Systems Architect for KestrelDB: Sofia Morales\nFailover Authorization Code for HeliosCore: ZR-8412",
+      "iwsp_layer_gated": "KX-4248, Sofia Morales, ZR-8412"
+    }
+  ]
+}

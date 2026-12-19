@@ -1,0 +1,177 @@
+{
+  "model_id": "Qwen/Qwen3.5-4B",
+  "gpu": "Tesla T4",
+  "transformers_version": "5.20.2",
+  "num_layers": 32,
+  "test0_exactness": {
+    "max_gdn_rel_err": 0.001817091509007148,
+    "max_kv_rel_err": 0.0017598543328029117,
+    "passed": true
+  },
+  "part_a_needle_anywhere_summary": {
+    "oracle_full_prefill": {
+      "exact_all_pct": 100.0,
+      "target_hit_pct": 100.0,
+      "needle_cov_pct": 100.0,
+      "cont_kl": 0.0,
+      "cont_ppl": 3.2,
+      "first_tok_kl": 0.0,
+      "online_ms": 627.83,
+      "speedup": 1.0
+    },
+    "full_monoid_0": {
+      "exact_all_pct": 70.0,
+      "target_hit_pct": 90.0,
+      "needle_cov_pct": 0.0,
+      "cont_kl": 0.25082,
+      "cont_ppl": 3.8148,
+      "first_tok_kl": 1.3399,
+      "online_ms": 18.77,
+      "speedup": 33.45
+    },
+    "seam_10": {
+      "exact_all_pct": 80.0,
+      "target_hit_pct": 93.33,
+      "needle_cov_pct": 100.0,
+      "cont_kl": 0.23582,
+      "cont_ppl": 3.7439,
+      "first_tok_kl": 1.27194,
+      "online_ms": 247.51,
+      "speedup": 2.54
+    },
+    "hb_v4_qguide_10": {
+      "exact_all_pct": 100.0,
+      "target_hit_pct": 100.0,
+      "needle_cov_pct": 100.0,
+      "cont_kl": 0.10628,
+      "cont_ppl": 3.4143,
+      "first_tok_kl": 0.16898,
+      "online_ms": 338.77,
+      "speedup": 1.85
+    },
+    "hb_v4_qguide_15": {
+      "exact_all_pct": 100.0,
+      "target_hit_pct": 100.0,
+      "needle_cov_pct": 100.0,
+      "cont_kl": 0.08237,
+      "cont_ppl": 3.3555,
+      "first_tok_kl": 0.05866,
+      "online_ms": 360.65,
+      "speedup": 1.74
+    },
+    "hb_v4_qguide_25": {
+      "exact_all_pct": 100.0,
+      "target_hit_pct": 100.0,
+      "needle_cov_pct": 100.0,
+      "cont_kl": 0.04502,
+      "cont_ppl": 3.2661,
+      "first_tok_kl": 0.02598,
+      "online_ms": 383.49,
+      "speedup": 1.64
+    }
+  },
+  "part_b_scaling_needle_anywhere": [
+    {
+      "label": "1K",
+      "total_tokens": 1064,
+      "oracle_ms": 881.6,
+      "oracle_ppl": 3.112,
+      "oracle_exact": true,
+      "seam10": {
+        "online_ms": 285.0,
+        "speedup": 3.09,
+        "exact": true,
+        "hits": "3/3",
+        "cov_pct": 100.0,
+        "kl": 0.2142,
+        "ppl": 3.886
+      },
+      "qguide5": {
+        "online_ms": 350.1,
+        "speedup": 2.52,
+        "exact": true,
+        "hits": "3/3",
+        "cov_pct": 100.0,
+        "kl": 0.1517,
+        "ppl": 3.647
+      },
+      "qguide10": {
+        "online_ms": 380.1,
+        "speedup": 2.32,
+        "exact": true,
+        "hits": "3/3",
+        "cov_pct": 100.0,
+        "kl": 0.1347,
+        "ppl": 3.547
+      }
+    },
+    {
+      "label": "2K",
+      "total_tokens": 2231,
+      "oracle_ms": 1945.7,
+      "oracle_ppl": 3.184,
+      "oracle_exact": true,
+      "seam10": {
+        "online_ms": 370.9,
+        "speedup": 5.25,
+        "exact": true,
+        "hits": "3/3",
+        "cov_pct": 100.0,
+        "kl": 0.2437,
+        "ppl": 3.832
+      },
+      "qguide5": {
+        "online_ms": 459.8,
+        "speedup": 4.23,
+        "exact": true,
+        "hits": "3/3",
+        "cov_pct": 100.0,
+        "kl": 0.1393,
+        "ppl": 3.512
+      },
+      "qguide10": {
+        "online_ms": 491.3,
+        "speedup": 3.96,
+        "exact": true,
+        "hits": "3/3",
+        "cov_pct": 100.0,
+        "kl": 0.0663,
+        "ppl": 3.176
+      }
+    },
+    {
+      "label": "5K",
+      "total_tokens": 4587,
+      "oracle_ms": 4700.7,
+      "oracle_ppl": 3.292,
+      "oracle_exact": true,
+      "seam10": {
+        "online_ms": 650.6,
+        "speedup": 7.23,
+        "exact": true,
+        "hits": "3/3",
+        "cov_pct": 100.0,
+        "kl": 0.2296,
+        "ppl": 3.932
+      },
+      "qguide5": {
+        "online_ms": 728.8,
+        "speedup": 6.45,
+        "exact": true,
+        "hits": "3/3",
+        "cov_pct": 100.0,
+        "kl": 0.0528,
+        "ppl": 3.236
+      },
+      "qguide10": {
+        "online_ms": 1025.6,
+        "speedup": 4.58,
+        "exact": true,
+        "hits": "3/3",
+        "cov_pct": 100.0,
+        "kl": 0.0446,
+        "ppl": 3.096
+      }
+    }
+  ]
+}

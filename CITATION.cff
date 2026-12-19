@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Hybrid-Blend in your research or serving engine, please cite it as below."
+title: "Hybrid-Blend: Non-Prefix Cache Composition & Query-Guided Sparse Refresh for Hybrid Gated DeltaNet + Attention LLMs"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+authors:
+  - family-names: Bendkule
+    given-names: Shlok
+    orcid: "https://orcid.org/0009-0004-8376-4387"
+repository-code: "https://github.com/l4rp7/hybrid-blend"
