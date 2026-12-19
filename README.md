@@ -1,6 +1,6 @@
 # Hybrid-Blend: Non-Prefix Cache Composition for Hybrid Gated DeltaNet + Attention LLMs
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-teal.svg)](LICENSE) [![Zenodo DOI](https://img.shields.io/badge/Zenodo-10.5281/zenodo.25432029-0f4c5c.svg)](https://doi.org/10.5281/zenodo.25432029) [![Hugging Face](https://img.shields.io/badge/HuggingFace-Dataset-f59e0b.svg)](https://huggingface.co/datasets/L4rp7/hybrid-blend)
 [![Models: Qwen3.5 0.8B / 2B / 4B](https://img.shields.io/badge/Verified-Qwen3.5%200.8B%20%7C%202B%20%7C%204B-0f766e.svg)](receipts/)
 
 **Hybrid-Blend** enables **non-prefix cache composition** (reordering and merging independently prefilled RAG chunks or parallel subagent contexts) for late-2026 hybrid linear-attention + full-attention LLMs such as **Qwen3.5** (3:1 Gated DeltaNet + Full Attention with `partial_rotary_factor=0.25`).
